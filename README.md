@@ -39,6 +39,7 @@ Sections that don't apply are marked `N/A — <reason>` instead of filled with c
 ## Repository layout
 
 ```
+LICENSE                     # MIT license
 SKILL.md                    # Skill entry point (frontmatter + orchestrator rules)
 META-PROMPT.md              # Meta prompt used to author/maintain the skill
 INSTALL.md                  # Install locations and linter usage details
@@ -89,3 +90,7 @@ python3 -m unittest scripts/test_spec_lint.py
 - A spec never restates a contract another repository document owns; it cites it and records only the delta.
 - Verifiers must be real: no mocks, hard-coded results or weakened assertions to fake success. One-shot mutations (deploy, payment, credentials) stay in `Operator actions` for a human.
 - The skill writes specifications only; it does not implement application code.
+
+## License
+
+[MIT](LICENSE)
