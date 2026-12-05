@@ -1,0 +1,12 @@
+[
+  {"query":"帮我为这个支付功能先写需求并审查，再写设计并检查冲突，最后拆成可执行任务","should_trigger":true},
+  {"query":"Create a GYSkills spec with requirements.md, design.md and tasks.md and validate each phase","should_trigger":true},
+  {"query":"把这个功能拆成需求、技术方案和任务，并保证全链路可追溯","should_trigger":true},
+  {"query":"审计我现有的 requirements/design/tasks，发现问题后按上游根因修复","should_trigger":true},
+  {"query":"我们要做一个复杂迁移，先把验收标准和设计审清楚再出任务 DAG","should_trigger":true},
+  {"query":"Implement TASK-AUTH-003 from the approved spec","should_trigger":false},
+  {"query":"Review this pull request for security issues","should_trigger":false},
+  {"query":"Write unit tests for this function","should_trigger":false},
+  {"query":"Explain what EARS requirements are","should_trigger":false},
+  {"query":"Fix the typo in requirements.md","should_trigger":false}
+]
